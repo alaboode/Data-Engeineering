@@ -1,0 +1,6 @@
+{"payment_type": 1, "payment_name": "Credit card"}
+{"payment_type": 2, "payment_name": "Cash"}
+{"payment_type": 3, "payment_name": "No charge"}
+{"payment_type": 4, "payment_name": "Dispute"}
+{"payment_type": 5, "payment_name": "Unknown"}
+{"payment_type": 6, "payment_name": "Voided trip"}
