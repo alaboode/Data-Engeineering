@@ -1,0 +1,7 @@
+*.parquet
+*.csv
+*.zip
+.env
+*.pem
+*credentials*
+__pycache__/
