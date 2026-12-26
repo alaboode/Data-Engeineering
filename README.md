@@ -39,6 +39,6 @@ Repository contents
 Keep final Glue scripts under src/, SQL files under sql/, evidence under docs/screenshots/, and the dashboard under reports/. Do not commit AWS keys, passwords, session tokens or large raw data files.
 
 ## team 
--> abdullah mohammed al-awaysi
+-> abdullah al-awaysi
 -> yacut jacob 
 -> saed barakat
