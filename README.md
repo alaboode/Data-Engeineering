@@ -37,3 +37,8 @@ Final checks before submission
 6. Add team-member contributions and verify payment-lookup mapping provenance.
 Repository contents
 Keep final Glue scripts under src/, SQL files under sql/, evidence under docs/screenshots/, and the dashboard under reports/. Do not commit AWS keys, passwords, session tokens or large raw data files.
+
+## team 
+-> abdullah mohammed al-awaysi
+-> yacut jacob 
+-> saed barakat
